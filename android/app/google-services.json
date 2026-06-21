@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "306165409350",
+    "project_id": "spacenewscore-115c3",
+    "storage_bucket": "spacenewscore-115c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:306165409350:android:527c76ee7de1699dc8cc47",
+        "android_client_info": {
+          "package_name": "com.example.remedial_pab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfbpBaXxTxBdB7KFYFeRp3kcHuTSkpKZg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
